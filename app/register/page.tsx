@@ -53,7 +53,7 @@ function RegisterForm() {
             });
             
             if (res.status === 201) {
-                router.push("/");
+                router.push("/home");
             } else {
                 const data = await res.json();
                 console.log(res.status);
