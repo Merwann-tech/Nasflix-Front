@@ -48,7 +48,7 @@ function Login() {
             });
             const response = await res.json();
             if (res.status === 200) {
-                sessionStorage.setItem("token", response["token"]);
+                localStorage.setItem("token", response["token"]);
                 window.location.href = "/home";
             } else {
                 setMessage("Email ou mot de passe incorrect");

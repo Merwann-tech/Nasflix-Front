@@ -53,6 +53,7 @@ function RegisterForm() {
             });
             
             if (res.status === 201) {
+                localStorage.setItem("token", (await res.json()).token);
                 router.push("/home");
             } else {
                 const data = await res.json();
